@@ -1,0 +1,20 @@
+{
+  "name": "ratatui_py",
+  "package": "ratatui-py",
+  "version": "1.0.0",
+  "title": "مكتبة ratatui_py للغة APL",
+  "description": "مكتبة ratatui_py للغة APL. كلمات عربية للغة APL تلف حزمة ratatui_py.",
+  "entry": "ratatui_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ratatui-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ratatui_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ratatui_py"
+}
