@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ratatui_py للغة APL
 
 مكتبة ratatui_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ratatui_py`.
